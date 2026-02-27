@@ -1,0 +1,4 @@
+lead_id,name,company,title,email,phone,source,status,last_contact,notes,objections
+1,Jamie Rivera,Rivera Property Group,Property Manager,jamie@riverapg.example,555-0101,Referral,Open,2026-02-10,"Manages 12 buildings. Interested in tenant amenities. Asked about installation timeline and support.","Worried about maintenance burden; unclear on revenue share."
+2,Avery Chen,NorthLoop Apartments,Community Director,avery@northloop.example,555-0102,Inbound,Open,2026-02-12,"High occupancy, wants premium feel. Mentioned competing vendor had outages. Likes data dashboards.","Concerned about reliability; wants SLA."
+3,Morgan Patel,Atlas Offices,Operations Lead,morgan@atlas.example,555-0103,Outbound,Cold,,"Looking to add convenience retail. Asked if micro-markets can fit in 6x8 space.","Price sensitivity; wants pilot first."
