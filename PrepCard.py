@@ -5,12 +5,24 @@ from prepcard.guardrails import safe_user_intent
 from prepcard.rag import retrieve_context, generate_call_prep
 from prepcard.schema import validate_output
 
+
 def lead_row_to_dict(row):
     cols = ["lead_id","name","company","title","email","phone","source","status","last_contact","notes","objections"]
     return {cols[i]: row[i] for i in range(len(cols))}
 
+
 st.set_page_config(page_title="PrepCard", layout="wide")
 init_db()
+
+# ---------- Session state ----------
+# Cache generated artifacts per lead so tab changes / text edits don't wipe output.
+if "prepcard_by_lead" not in st.session_state:
+    st.session_state.prepcard_by_lead = {}  # lead_id -> {"output":..., "retrieved":..., "ok":..., "errs":...}
+
+# Persist edited email per lead.
+if "edited_email_by_lead" not in st.session_state:
+    st.session_state.edited_email_by_lead = {}  # lead_id -> str
+
 
 st.title("PrepCard — Lead RAG Call Prep (Demo)")
 st.caption("CSV → SQLite → retrieval w/ citations → structured call prep → logs")
@@ -27,7 +39,8 @@ lead_id = int(lead_options[selected])
 lead_row = get_lead(lead_id)
 lead = lead_row_to_dict(lead_row)
 
-a, b = st.columns([1,1])
+a, b = st.columns([1, 1])
+
 with a:
     st.subheader("Lead record")
     st.json({k: lead[k] for k in ["lead_id","name","company","title","email","phone","source","status","last_contact"]})
@@ -39,7 +52,10 @@ with b:
     intent = safe_user_intent(st.text_input("Intent", "Prepare for next call; focus on objections and next steps."))
     top_k = st.slider("Retrieved chunks", 3, 12, 6)
 
-    if st.button("Generate PrepCard", type="primary"):
+    generate_clicked = st.button("Generate PrepCard", type="primary")
+
+    # ----- Compute ONLY on click -----
+    if generate_clicked:
         query = f"{lead['name']} {lead['company']} {intent}"
         retrieved = retrieve_context(query=query, top_k=top_k)
         retrieved["results"] = [r for r in retrieved["results"] if int(r["lead_id"]) == lead_id]
@@ -47,63 +63,92 @@ with b:
         output = generate_call_prep(lead=lead, retrieved=retrieved)
         ok, errs = validate_output(output)
 
-        if ok:
-            st.success("Schema-valid output")
-        else:
-            st.error("Schema validation failed")
-            st.write(errs)
+        # Cache for persistence across reruns/tab switches/text edits
+        st.session_state.prepcard_by_lead[lead_id] = {
+            "output": output,
+            "retrieved": retrieved,
+            "ok": ok,
+            "errs": errs,
+            "intent": intent,
+            "top_k": top_k,
+        }
 
-        # ---- Pretty PrepCard rendering ----
-        st.subheader("PrepCard")
+        # Initialize editable email for this lead on first generation (or overwrite each generation—your choice)
+        st.session_state.edited_email_by_lead[lead_id] = output.get("email_draft", "")
 
-        # Headline summary
-        st.markdown(output.get("call_prep", ""))
-
-        c1, c2, c3 = st.columns(3)
-        with c1:
-            st.markdown("### Key points")
-            for x in output.get("key_points", []):
-                st.markdown(f"- {x}")
-        with c2:
-            st.markdown("### Risks / objections")
-            for x in output.get("risks", []):
-                st.markdown(f"- {x}")
-        with c3:
-            st.markdown("### Next steps")
-            for x in output.get("next_steps", []):
-                st.markdown(f"- {x}")
-
-        st.markdown("---")
-
-        # Email draft
-        st.markdown("### Email draft")
-        st.code(output.get("email_draft", ""), language="text")
-        st.caption("Tip: click inside the box, Ctrl+A then Ctrl+C to copy.")
-
-        # Citations
-        st.markdown("### Citations")
-        cits = output.get("citations", [])
-        if cits:
-            st.dataframe(pd.DataFrame(cits), use_container_width=True)
-        else:
-            st.info("No citations returned.")
-
-        # Optional: keep raw JSON + retrieval debug collapsible
-        with st.expander("Raw output JSON"):
-            st.json(output)
-
-        with st.expander("Retrieved context (debug)"):
-            st.json(retrieved)
-
-        st.subheader("Output (JSON)")
-        st.json(output)
-
-        st.subheader("Citations")
-        cits = output.get("citations", [])
-        st.dataframe(pd.DataFrame(cits), use_container_width=True)
-
-        st.subheader("Retrieved (debug)")
-        st.json(retrieved)
-
+        # Log once per generation
         log_interaction(lead_id=lead_id, user_intent=intent, retrieved=retrieved, output=output)
-        st.caption("Logged.")
+
+    # ----- Render from cached state every rerun -----
+    pc = st.session_state.prepcard_by_lead.get(lead_id)
+
+    if not pc:
+        st.info("Click **Generate PrepCard** to create results for this lead.")
+    else:
+        output = pc["output"]
+        retrieved = pc["retrieved"]
+        ok = pc["ok"]
+        errs = pc["errs"]
+
+        tab1, tab2, tab3, tab4 = st.tabs(["PrepCard", "Email", "Citations", "Debug"])
+
+        with tab1:
+            st.subheader("PrepCard")
+            st.markdown(output.get("call_prep", ""))
+
+            c1, c2, c3 = st.columns(3)
+            with c1:
+                st.markdown("### Key points")
+                for x in output.get("key_points", []):
+                    st.markdown(f"- {x}")
+            with c2:
+                st.markdown("### Risks / objections")
+                for x in output.get("risks", []):
+                    st.markdown(f"- {x}")
+            with c3:
+                st.markdown("### Next steps")
+                for x in output.get("next_steps", []):
+                    st.markdown(f"- {x}")
+
+            st.markdown("---")
+            if ok:
+                st.success("Schema-valid output")
+            else:
+                st.error("Schema validation failed")
+                st.write(errs)
+
+        with tab2:
+            st.subheader("Email draft")
+            st.info("Demo note: this email is a scripted template (offline/no LLM). Swap-in point: 'generate_call_prep()' in `prepcard/rag.py` can replace `email_draft` with an LLM-generated draft using `lead + retrieved` context.")
+
+            # Persist edits per lead
+            if lead_id not in st.session_state.edited_email_by_lead:
+                st.session_state.edited_email_by_lead[lead_id] = output.get("email_draft", "")
+
+            st.session_state.edited_email_by_lead[lead_id] = st.text_area(
+                "Edit before sending",
+                value=st.session_state.edited_email_by_lead[lead_id],
+                height=220,
+                key=f"email_editor_{lead_id}",  # ensures widget stability per lead
+            )
+
+            st.download_button(
+                "Download email.txt",
+                st.session_state.edited_email_by_lead[lead_id],
+                file_name=f"email_lead_{lead_id}.txt",
+            )
+
+        with tab3:
+            st.subheader("Citations")
+            cits = output.get("citations", [])
+            if cits:
+                st.dataframe(pd.DataFrame(cits), use_container_width=True)
+            else:
+                st.info("No citations returned.")
+
+        with tab4:
+            st.subheader("Debug (dev)")
+            st.markdown("**Raw output JSON**")
+            st.json(output)
+            st.markdown("**Retrieved context**")
+            st.json(retrieved)

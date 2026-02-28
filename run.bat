@@ -2,51 +2,29 @@
 setlocal
 cd /d "%~dp0"
 
-echo === PrepCard runner ===
-echo Working dir: %CD%
-echo.
-
-REM Require venv
+REM Create venv if missing
 if not exist ".venv\Scripts\python.exe" (
-  echo ERROR: .venv not found. Run setup once:
-  echo   python -m venv .venv
-  echo   .venv\Scripts\activate
-  echo   python -m pip install -r requirements.txt
-  pause
-  exit /b 1
+  python -m venv .venv
 )
 
+REM Activate venv (must be CALL)
 call ".venv\Scripts\activate"
 
-REM Verify deps exist (no reinstall)
+REM Install deps only if missing
 python -c "import streamlit, pandas, numpy" >nul 2>nul
-if %ERRORLEVEL% NEQ 0 (
-  echo ERROR: Dependencies missing in venv. Run:
-  echo   .venv\Scripts\activate
-  echo   python -m pip install -r requirements.txt
-  pause
-  exit /b 1
+if errorlevel 1 (
+  echo Installing missing dependencies...
+  python -m pip install -r requirements.txt
 )
 
-REM Verify data exists
-if not exist "data\leads.csv" (
-  echo ERROR: data\leads.csv not found.
-  pause
-  exit /b 1
-)
-
-REM Ingest only if DB missing (fast startup)
-if not exist "rag_demo.sqlite" (
-  echo DB not found - ingesting leads...
+REM Optional: auto-ingest if DB missing or CSV newer
+python -c "import os,sys; csv=r'data\leads.csv'; db=r'rag_demo.sqlite'; need=(not os.path.exists(db)) or (os.path.getmtime(csv) > os.path.getmtime(db)); sys.exit(0 if need else 1)" >nul 2>nul
+if not errorlevel 1 (
+  echo Ingesting leads...
   python -c "from prepcard.ingest import ingest; ingest(r'data\leads.csv', fresh=True)"
-  if %ERRORLEVEL% NEQ 0 (
-    echo ERROR: ingestion failed.
-    pause
-    exit /b 1
-  )
 )
 
-echo Starting Streamlit...
+REM Run Streamlit in this terminal (same behavior as manual run)
 python -m streamlit run PrepCard.py
 
 pause

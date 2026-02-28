@@ -31,7 +31,7 @@
     <Compile Include="prepcard\__init__.py" />
   </ItemGroup>
   <ItemGroup>
-    <Content Include="data\leads.cv" />
+    <Content Include="data\leads.csv" />
     <Content Include="README.md" />
     <Content Include="requirements.txt" />
     <Content Include="run.bat" />

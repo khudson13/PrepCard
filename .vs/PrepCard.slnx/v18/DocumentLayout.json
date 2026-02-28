@@ -1,54 +1,53 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Repos\\PrepCard\\PrepCard\\",
+  "WorkspaceRootPath": "E:\\Repos\\PrepCard\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|C:\\Repos\\PrepCard\\PrepCard\\run.bat||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|solutionrelative:run.bat||{3B902123-F8A7-4915-9F01-361F908088D0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|C:\\Repos\\PrepCard\\PrepCard\\PrepCard.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "AbsoluteMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|E:\\Repos\\PrepCard\\PrepCard.py||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|solutionrelative:PrepCard.py||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|C:\\Repos\\PrepCard\\PrepCard\\requirements.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|solutionrelative:requirements.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|C:\\Repos\\PrepCard\\PrepCard\\data\\leads.cv||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|solutionrelative:data\\leads.cv||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|C:\\Repos\\PrepCard\\PrepCard\\prepcard\\ingest.py||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|solutionrelative:prepcard\\ingest.py||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|C:\\Repos\\PrepCard\\PrepCard\\prepcard\\rag.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "AbsoluteMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|E:\\Repos\\PrepCard\\prepcard\\rag.py||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|solutionrelative:prepcard\\rag.py||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|C:\\Repos\\PrepCard\\PrepCard\\prepcard\\schema.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "AbsoluteMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|E:\\Repos\\PrepCard\\run.bat||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|solutionrelative:run.bat||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|E:\\Repos\\PrepCard\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Repos\\PrepCard\\PrepCard\\Data\\leads.cv||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|E:\\Repos\\PrepCard\\requirements.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|solutionrelative:requirements.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|E:\\Repos\\PrepCard\\prepcard\\ingest.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|solutionrelative:prepcard\\ingest.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|E:\\Repos\\PrepCard\\prepcard\\schema.py||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|solutionrelative:prepcard\\schema.py||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|C:\\Repos\\PrepCard\\PrepCard\\prepcard\\guardrails.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "AbsoluteMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|E:\\Repos\\PrepCard\\prepcard\\guardrails.py||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|solutionrelative:prepcard\\guardrails.py||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|C:\\Repos\\PrepCard\\PrepCard\\prepcard\\local_embed.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "AbsoluteMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|E:\\Repos\\PrepCard\\prepcard\\local_embed.py||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|solutionrelative:prepcard\\local_embed.py||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|C:\\Repos\\PrepCard\\PrepCard\\prepcard\\db.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "AbsoluteMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|E:\\Repos\\PrepCard\\prepcard\\db.py||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|solutionrelative:prepcard\\db.py||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|C:\\Repos\\PrepCard\\PrepCard\\prepcard\\__init__.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "AbsoluteMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|E:\\Repos\\PrepCard\\prepcard\\__init__.py||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|solutionrelative:prepcard\\__init__.py||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|C:\\Repos\\PrepCard\\PrepCard\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
-      "RelativeMoniker": "D:0:0:{281690A9-76D4-4879-A838-D25F9F87AFF7}|PrepCard.pyproj|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
     }
   ],
   "DocumentGroupContainers": [
@@ -58,41 +57,49 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 11,
           "Children": [
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "run.bat",
-              "DocumentMoniker": "C:\\Repos\\PrepCard\\PrepCard\\run.bat",
+              "DocumentMoniker": "E:\\Repos\\PrepCard\\run.bat",
               "RelativeDocumentMoniker": "run.bat",
-              "ToolTip": "C:\\Repos\\PrepCard\\PrepCard\\run.bat",
+              "ToolTip": "E:\\Repos\\PrepCard\\run.bat",
               "RelativeToolTip": "run.bat",
-              "ViewState": "AgIAABoAAAAAAAAAAAAYwDMAAAAFAAAAAAAAAA==",
-              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAG7SURBVDhPzZTNSxtBHEBfPGipJ\u002B2iGFBjzJqu4nda0EO99CaCeBOEQlsotCCUakMO6sWrBz8QlZaWInjxXyjtQbNKwCqYUGObRKIosfFSKTazcXsQQWZXJOqhD4aB37x5cxu4TUzTlEc3xhHwD8bBdMkH18ORyLtOrLOr23YH00XAP2BmMplbWQH/gJl34WELuweHfF5eYz91JB9dim3wz8lf9G8Rfib2\u002BH18TGQ7xnJog1T66rBtMByNkzpMc3qaxdegkc0a7Ozuk9w7kFULtsEmzYNhGHhc5VRVOPG6KzEMQb2myqoF22A4GkOIDOGtH2zHdtiIRBFC8DUYklULtsGyUoWyEgUhBF\u002BWVskaBiVKEW2tjbJqwTZYqhTT0dZKg6ZypyCfWq\u002Bbx4/aiSeTvPIPsb4Z5lc6LV\u002BDy4LnVJY76e3pxFtdxeS7j8x8mKeuxsP49Cxz7z/JOlwVvEitWk1djYeXz55Qr91HVd2yArkEI9\u002B3WA2FGJuYIqivENR1WYFcgk/7eul/8RxdX\u002BHt635GR4ZlBXIJKveK8bU0s7gwz8MHPgoL78oKnH1fb\u002BLgyPnHscdMyJP/j39Wh9oGPXeiTgAAAABJRU5ErkJggg==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAFAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAE8SURBVDhPvZJNSwJRGIWfmcaQiH6DEdEHFBEFBe6KoKKoTf8iAlOmgdbipqBf0rKICAuDkj4WERgulL5o06gLx9S53lZJzrVQgh54uXDOuefdvPAXpJReqW00y4xkQAa8RmtoWb2dz4tLKw0vyACWGZaVSkWZ48SVPDpLKvr3scyw1BtWAPfpLIenl9i5PO92jv2DODd3KW\u002BsjlJg6DqOU2JidIjJsWGckoNhKLE6iuMKQbVaQdQENSFwq1VcV3hjdZSCcrmMBsTPk5wkLtA0SF7f4pQ\u002BvFFoVjA\u002BMsja8hw93V0IV/D69sLj8xOx3T1SD2lvXC34YnVhlvmZIIV8gei2Sd628fs7vbGfCwCKRQdDh/VQBJ\u002Bvo\u002Bnl/low0N/HVmiD4PQUO7EovQH15jTL3MyApjotIbNe5f/5BEiOoURWS5r0AAAAAElFTkSuQmCC",
               "WhenOpened": "2026-02-27T07:06:22.361Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "leads.cv",
               "DocumentMoniker": "C:\\Repos\\PrepCard\\PrepCard\\Data\\leads.cv",
-              "RelativeDocumentMoniker": "Data\\leads.cv",
               "ToolTip": "C:\\Repos\\PrepCard\\PrepCard\\Data\\leads.cv",
-              "RelativeToolTip": "Data\\leads.cv",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAADTAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-02-27T06:58:55.694Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-27T06:58:55.694Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "requirements.txt",
-              "DocumentMoniker": "C:\\Repos\\PrepCard\\PrepCard\\requirements.txt",
+              "DocumentMoniker": "E:\\Repos\\PrepCard\\requirements.txt",
               "RelativeDocumentMoniker": "requirements.txt",
-              "ToolTip": "C:\\Repos\\PrepCard\\PrepCard\\requirements.txt",
+              "ToolTip": "E:\\Repos\\PrepCard\\requirements.txt",
               "RelativeToolTip": "requirements.txt",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
@@ -101,115 +108,115 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "local_embed.py",
-              "DocumentMoniker": "C:\\Repos\\PrepCard\\PrepCard\\PrepCard\\local_embed.py",
+              "DocumentMoniker": "E:\\Repos\\PrepCard\\PrepCard\\local_embed.py",
               "RelativeDocumentMoniker": "PrepCard\\local_embed.py",
-              "ToolTip": "C:\\Repos\\PrepCard\\PrepCard\\PrepCard\\local_embed.py",
+              "ToolTip": "E:\\Repos\\PrepCard\\PrepCard\\local_embed.py",
               "RelativeToolTip": "PrepCard\\local_embed.py",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHfSURBVDhPpZCxaxNhGMZ/9zVJaUuDUlq1FBWLZBFTCXo4BFyU1qGKi4OkIHhkzF/g0KF00M2lR9YUdDDQQVAcJILoQUd1UNRmkhoRm8RL777v7nOoCZd4AcEH3uF5nvd73vd74X\u002BgtTai3LIsHeWDEEJct217a1DvwbIs7bpubFUqFW3b9naxWLwWfSOipAvHcfqqi0KhkMtms3cty1rsaomeG4FpmoMSANVqlXQ6nQMWgacMC4hOBchduEj\u002ByjKjScGh8SS1Wq3nxQZEN3j1eY/Vrfe8rTeQvsf89ARLS1cz5XIZ/uUGXxptQiVRUhJIybudXaZn52a7vbEBpmkyNb/A69YM9W8tDEJOTI2hpI\u002BSkvOZH2f13sNAB\u002B07sV9wHIdH9Unquz9RvoeUPtL3UFISKkky\u002BAT7HwTi6FpsgGma3N9\u002Bg5I\u002BKaFZyU8wOpJChwHnjiuE9wKCXyC/zsQGOI7DeELjtiUPbgky6Wd/HA3KBelC4AIpNfQGl88cQ0mfI5PugRhKkM2DUk0INYwtPI/dAGAlf4rbl06T6DyBVgeCABJzYPhwcm0V8ICNvwJKpVIf37h3IxSyKVAuBMDIYQAMw1jvaxwGrYNl3Xq5o79vat3Y3Nedj4\u002B11je7/m\u002BXOuyzFtDhUgAAAABJRU5ErkJggg==",
               "WhenOpened": "2026-02-27T06:58:01.676Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "schema.py",
-              "DocumentMoniker": "C:\\Repos\\PrepCard\\PrepCard\\PrepCard\\schema.py",
+              "DocumentMoniker": "E:\\Repos\\PrepCard\\PrepCard\\schema.py",
               "RelativeDocumentMoniker": "PrepCard\\schema.py",
-              "ToolTip": "C:\\Repos\\PrepCard\\PrepCard\\PrepCard\\schema.py",
+              "ToolTip": "E:\\Repos\\PrepCard\\PrepCard\\schema.py",
               "RelativeToolTip": "PrepCard\\schema.py",
               "ViewState": "AgIAAAIAAAAAAAAAAAAqwBoAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHfSURBVDhPpZCxaxNhGMZ/9zVJaUuDUlq1FBWLZBFTCXo4BFyU1qGKi4OkIHhkzF/g0KF00M2lR9YUdDDQQVAcJILoQUd1UNRmkhoRm8RL777v7nOoCZd4AcEH3uF5nvd73vd74X\u002BgtTai3LIsHeWDEEJct217a1DvwbIs7bpubFUqFW3b9naxWLwWfSOipAvHcfqqi0KhkMtms3cty1rsaomeG4FpmoMSANVqlXQ6nQMWgacMC4hOBchduEj\u002ByjKjScGh8SS1Wq3nxQZEN3j1eY/Vrfe8rTeQvsf89ARLS1cz5XIZ/uUGXxptQiVRUhJIybudXaZn52a7vbEBpmkyNb/A69YM9W8tDEJOTI2hpI\u002BSkvOZH2f13sNAB\u002B07sV9wHIdH9Unquz9RvoeUPtL3UFISKkky\u002BAT7HwTi6FpsgGma3N9\u002Bg5I\u002BKaFZyU8wOpJChwHnjiuE9wKCXyC/zsQGOI7DeELjtiUPbgky6Wd/HA3KBelC4AIpNfQGl88cQ0mfI5PugRhKkM2DUk0INYwtPI/dAGAlf4rbl06T6DyBVgeCABJzYPhwcm0V8ICNvwJKpVIf37h3IxSyKVAuBMDIYQAMw1jvaxwGrYNl3Xq5o79vat3Y3Nedj4\u002B11je7/m\u002BXOuyzFtDhUgAAAABJRU5ErkJggg==",
               "WhenOpened": "2026-02-27T06:57:41.792Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "guardrails.py",
-              "DocumentMoniker": "C:\\Repos\\PrepCard\\PrepCard\\PrepCard\\guardrails.py",
+              "DocumentMoniker": "E:\\Repos\\PrepCard\\PrepCard\\guardrails.py",
               "RelativeDocumentMoniker": "PrepCard\\guardrails.py",
-              "ToolTip": "C:\\Repos\\PrepCard\\PrepCard\\PrepCard\\guardrails.py",
+              "ToolTip": "E:\\Repos\\PrepCard\\PrepCard\\guardrails.py",
               "RelativeToolTip": "PrepCard\\guardrails.py",
               "ViewState": "AgIAAAQAAAAAAAAAAAAqwBwAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHfSURBVDhPpZCxaxNhGMZ/9zVJaUuDUlq1FBWLZBFTCXo4BFyU1qGKi4OkIHhkzF/g0KF00M2lR9YUdDDQQVAcJILoQUd1UNRmkhoRm8RL777v7nOoCZd4AcEH3uF5nvd73vd74X\u002BgtTai3LIsHeWDEEJct217a1DvwbIs7bpubFUqFW3b9naxWLwWfSOipAvHcfqqi0KhkMtms3cty1rsaomeG4FpmoMSANVqlXQ6nQMWgacMC4hOBchduEj\u002ByjKjScGh8SS1Wq3nxQZEN3j1eY/Vrfe8rTeQvsf89ARLS1cz5XIZ/uUGXxptQiVRUhJIybudXaZn52a7vbEBpmkyNb/A69YM9W8tDEJOTI2hpI\u002BSkvOZH2f13sNAB\u002B07sV9wHIdH9Unquz9RvoeUPtL3UFISKkky\u002BAT7HwTi6FpsgGma3N9\u002Bg5I\u002BKaFZyU8wOpJChwHnjiuE9wKCXyC/zsQGOI7DeELjtiUPbgky6Wd/HA3KBelC4AIpNfQGl88cQ0mfI5PugRhKkM2DUk0INYwtPI/dAGAlf4rbl06T6DyBVgeCABJzYPhwcm0V8ICNvwJKpVIf37h3IxSyKVAuBMDIYQAMw1jvaxwGrYNl3Xq5o79vat3Y3Nedj4\u002B11je7/m\u002BXOuyzFtDhUgAAAABJRU5ErkJggg==",
               "WhenOpened": "2026-02-27T06:57:20.292Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "rag.py",
-              "DocumentMoniker": "C:\\Repos\\PrepCard\\PrepCard\\PrepCard\\rag.py",
+              "DocumentMoniker": "E:\\Repos\\PrepCard\\PrepCard\\rag.py",
               "RelativeDocumentMoniker": "PrepCard\\rag.py",
-              "ToolTip": "C:\\Repos\\PrepCard\\PrepCard\\PrepCard\\rag.py",
+              "ToolTip": "E:\\Repos\\PrepCard\\PrepCard\\rag.py",
               "RelativeToolTip": "PrepCard\\rag.py",
-              "ViewState": "AgIAAC8AAAAAAAAAAAAqwEcAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHfSURBVDhPpZCxaxNhGMZ/9zVJaUuDUlq1FBWLZBFTCXo4BFyU1qGKi4OkIHhkzF/g0KF00M2lR9YUdDDQQVAcJILoQUd1UNRmkhoRm8RL777v7nOoCZd4AcEH3uF5nvd73vd74X\u002BgtTai3LIsHeWDEEJct217a1DvwbIs7bpubFUqFW3b9naxWLwWfSOipAvHcfqqi0KhkMtms3cty1rsaomeG4FpmoMSANVqlXQ6nQMWgacMC4hOBchduEj\u002ByjKjScGh8SS1Wq3nxQZEN3j1eY/Vrfe8rTeQvsf89ARLS1cz5XIZ/uUGXxptQiVRUhJIybudXaZn52a7vbEBpmkyNb/A69YM9W8tDEJOTI2hpI\u002BSkvOZH2f13sNAB\u002B07sV9wHIdH9Unquz9RvoeUPtL3UFISKkky\u002BAT7HwTi6FpsgGma3N9\u002Bg5I\u002BKaFZyU8wOpJChwHnjiuE9wKCXyC/zsQGOI7DeELjtiUPbgky6Wd/HA3KBelC4AIpNfQGl88cQ0mfI5PugRhKkM2DUk0INYwtPI/dAGAlf4rbl06T6DyBVgeCABJzYPhwcm0V8ICNvwJKpVIf37h3IxSyKVAuBMDIYQAMw1jvaxwGrYNl3Xq5o79vat3Y3Nedj4\u002B11je7/m\u002BXOuyzFtDhUgAAAABJRU5ErkJggg==",
               "WhenOpened": "2026-02-27T06:57:06.763Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "ingest.py",
-              "DocumentMoniker": "C:\\Repos\\PrepCard\\PrepCard\\PrepCard\\ingest.py",
+              "DocumentMoniker": "E:\\Repos\\PrepCard\\PrepCard\\ingest.py",
               "RelativeDocumentMoniker": "PrepCard\\ingest.py",
-              "ToolTip": "C:\\Repos\\PrepCard\\PrepCard\\PrepCard\\ingest.py",
+              "ToolTip": "E:\\Repos\\PrepCard\\PrepCard\\ingest.py",
               "RelativeToolTip": "PrepCard\\ingest.py",
               "ViewState": "AgIAACIAAAAAAAAAAAAqwDoAAABJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHfSURBVDhPpZCxaxNhGMZ/9zVJaUuDUlq1FBWLZBFTCXo4BFyU1qGKi4OkIHhkzF/g0KF00M2lR9YUdDDQQVAcJILoQUd1UNRmkhoRm8RL777v7nOoCZd4AcEH3uF5nvd73vd74X\u002BgtTai3LIsHeWDEEJct217a1DvwbIs7bpubFUqFW3b9naxWLwWfSOipAvHcfqqi0KhkMtms3cty1rsaomeG4FpmoMSANVqlXQ6nQMWgacMC4hOBchduEj\u002ByjKjScGh8SS1Wq3nxQZEN3j1eY/Vrfe8rTeQvsf89ARLS1cz5XIZ/uUGXxptQiVRUhJIybudXaZn52a7vbEBpmkyNb/A69YM9W8tDEJOTI2hpI\u002BSkvOZH2f13sNAB\u002B07sV9wHIdH9Unquz9RvoeUPtL3UFISKkky\u002BAT7HwTi6FpsgGma3N9\u002Bg5I\u002BKaFZyU8wOpJChwHnjiuE9wKCXyC/zsQGOI7DeELjtiUPbgky6Wd/HA3KBelC4AIpNfQGl88cQ0mfI5PugRhKkM2DUk0INYwtPI/dAGAlf4rbl06T6DyBVgeCABJzYPhwcm0V8ICNvwJKpVIf37h3IxSyKVAuBMDIYQAMw1jvaxwGrYNl3Xq5o79vat3Y3Nedj4\u002B11je7/m\u002BXOuyzFtDhUgAAAABJRU5ErkJggg==",
               "WhenOpened": "2026-02-27T06:56:49.732Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "PrepCard.py",
-              "DocumentMoniker": "C:\\Repos\\PrepCard\\PrepCard\\PrepCard.py",
+              "DocumentMoniker": "E:\\Repos\\PrepCard\\PrepCard.py",
               "RelativeDocumentMoniker": "PrepCard.py",
-              "ToolTip": "C:\\Repos\\PrepCard\\PrepCard\\PrepCard.py",
+              "ToolTip": "E:\\Repos\\PrepCard\\PrepCard.py",
               "RelativeToolTip": "PrepCard.py",
-              "ViewState": "AgIAADMAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAUwHkAAABkAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHfSURBVDhPpZCxaxNhGMZ/9zVJaUuDUlq1FBWLZBFTCXo4BFyU1qGKi4OkIHhkzF/g0KF00M2lR9YUdDDQQVAcJILoQUd1UNRmkhoRm8RL777v7nOoCZd4AcEH3uF5nvd73vd74X\u002BgtTai3LIsHeWDEEJct217a1DvwbIs7bpubFUqFW3b9naxWLwWfSOipAvHcfqqi0KhkMtms3cty1rsaomeG4FpmoMSANVqlXQ6nQMWgacMC4hOBchduEj\u002ByjKjScGh8SS1Wq3nxQZEN3j1eY/Vrfe8rTeQvsf89ARLS1cz5XIZ/uUGXxptQiVRUhJIybudXaZn52a7vbEBpmkyNb/A69YM9W8tDEJOTI2hpI\u002BSkvOZH2f13sNAB\u002B07sV9wHIdH9Unquz9RvoeUPtL3UFISKkky\u002BAT7HwTi6FpsgGma3N9\u002Bg5I\u002BKaFZyU8wOpJChwHnjiuE9wKCXyC/zsQGOI7DeELjtiUPbgky6Wd/HA3KBelC4AIpNfQGl88cQ0mfI5PugRhKkM2DUk0INYwtPI/dAGAlf4rbl06T6DyBVgeCABJzYPhwcm0V8ICNvwJKpVIf37h3IxSyKVAuBMDIYQAMw1jvaxwGrYNl3Xq5o79vat3Y3Nedj4\u002B11je7/m\u002BXOuyzFtDhUgAAAABJRU5ErkJggg==",
               "WhenOpened": "2026-02-27T01:33:18.132Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "db.py",
-              "DocumentMoniker": "C:\\Repos\\PrepCard\\PrepCard\\PrepCard\\db.py",
+              "DocumentMoniker": "E:\\Repos\\PrepCard\\PrepCard\\db.py",
               "RelativeDocumentMoniker": "PrepCard\\db.py",
-              "ToolTip": "C:\\Repos\\PrepCard\\PrepCard\\PrepCard\\db.py",
+              "ToolTip": "E:\\Repos\\PrepCard\\PrepCard\\db.py",
               "RelativeToolTip": "PrepCard\\db.py",
               "ViewState": "AgIAAIQAAAAAAAAAAAAqwJwAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHfSURBVDhPpZCxaxNhGMZ/9zVJaUuDUlq1FBWLZBFTCXo4BFyU1qGKi4OkIHhkzF/g0KF00M2lR9YUdDDQQVAcJILoQUd1UNRmkhoRm8RL777v7nOoCZd4AcEH3uF5nvd73vd74X\u002BgtTai3LIsHeWDEEJct217a1DvwbIs7bpubFUqFW3b9naxWLwWfSOipAvHcfqqi0KhkMtms3cty1rsaomeG4FpmoMSANVqlXQ6nQMWgacMC4hOBchduEj\u002ByjKjScGh8SS1Wq3nxQZEN3j1eY/Vrfe8rTeQvsf89ARLS1cz5XIZ/uUGXxptQiVRUhJIybudXaZn52a7vbEBpmkyNb/A69YM9W8tDEJOTI2hpI\u002BSkvOZH2f13sNAB\u002B07sV9wHIdH9Unquz9RvoeUPtL3UFISKkky\u002BAT7HwTi6FpsgGma3N9\u002Bg5I\u002BKaFZyU8wOpJChwHnjiuE9wKCXyC/zsQGOI7DeELjtiUPbgky6Wd/HA3KBelC4AIpNfQGl88cQ0mfI5PugRhKkM2DUk0INYwtPI/dAGAlf4rbl06T6DyBVgeCABJzYPhwcm0V8ICNvwJKpVIf37h3IxSyKVAuBMDIYQAMw1jvaxwGrYNl3Xq5o79vat3Y3Nedj4\u002B11je7/m\u002BXOuyzFtDhUgAAAABJRU5ErkJggg==",
               "WhenOpened": "2026-02-27T06:56:38.835Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "__init__.py (prepcard)",
-              "DocumentMoniker": "C:\\Repos\\PrepCard\\PrepCard\\PrepCard\\__init__.py",
+              "DocumentMoniker": "E:\\Repos\\PrepCard\\PrepCard\\__init__.py",
               "RelativeDocumentMoniker": "PrepCard\\__init__.py",
-              "ToolTip": "C:\\Repos\\PrepCard\\PrepCard\\PrepCard\\__init__.py",
+              "ToolTip": "E:\\Repos\\PrepCard\\PrepCard\\__init__.py",
               "RelativeToolTip": "PrepCard\\__init__.py",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHfSURBVDhPpZCxaxNhGMZ/9zVJaUuDUlq1FBWLZBFTCXo4BFyU1qGKi4OkIHhkzF/g0KF00M2lR9YUdDDQQVAcJILoQUd1UNRmkhoRm8RL777v7nOoCZd4AcEH3uF5nvd73vd74X\u002BgtTai3LIsHeWDEEJct217a1DvwbIs7bpubFUqFW3b9naxWLwWfSOipAvHcfqqi0KhkMtms3cty1rsaomeG4FpmoMSANVqlXQ6nQMWgacMC4hOBchduEj\u002ByjKjScGh8SS1Wq3nxQZEN3j1eY/Vrfe8rTeQvsf89ARLS1cz5XIZ/uUGXxptQiVRUhJIybudXaZn52a7vbEBpmkyNb/A69YM9W8tDEJOTI2hpI\u002BSkvOZH2f13sNAB\u002B07sV9wHIdH9Unquz9RvoeUPtL3UFISKkky\u002BAT7HwTi6FpsgGma3N9\u002Bg5I\u002BKaFZyU8wOpJChwHnjiuE9wKCXyC/zsQGOI7DeELjtiUPbgky6Wd/HA3KBelC4AIpNfQGl88cQ0mfI5PugRhKkM2DUk0INYwtPI/dAGAlf4rbl06T6DyBVgeCABJzYPhwcm0V8ICNvwJKpVIf37h3IxSyKVAuBMDIYQAMw1jvaxwGrYNl3Xq5o79vat3Y3Nedj4\u002B11je7/m\u002BXOuyzFtDhUgAAAABJRU5ErkJggg==",
               "WhenOpened": "2026-02-27T06:56:22.334Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 3,
               "Title": "README.md",
-              "DocumentMoniker": "C:\\Repos\\PrepCard\\PrepCard\\README.md",
+              "DocumentMoniker": "E:\\Repos\\PrepCard\\README.md",
               "RelativeDocumentMoniker": "README.md",
-              "ToolTip": "C:\\Repos\\PrepCard\\PrepCard\\README.md",
+              "ToolTip": "E:\\Repos\\PrepCard\\README.md",
               "RelativeToolTip": "README.md",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
